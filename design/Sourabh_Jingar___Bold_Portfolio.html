@@ -1,0 +1,822 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sourabh Jingar — Full-Stack Software Engineer &amp; Project Lead</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">
+    globalThis.tailwind = globalThis.tailwind || {};
+    globalThis.tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'cream': '#FFF8F0',
+            'cream-alt': '#F7EFE5',
+            'ink': '#111110',
+            'ink-muted': '#4A4945',
+            'ink-soft': '#C9C4BA',
+            'lime': '#D7EC23',
+            'lime-hover': '#C7DC16',
+            'yellow': '#FCD32A',
+            'mint': '#9BF08B',
+            'dark-muted': '#B8B4AC',
+          },
+          fontFamily: {
+            'display': ['"Barlow Condensed"', 'sans-serif'],
+            'mono': ['"JetBrains Mono"', 'monospace'],
+            'body': ['"Inter"', 'sans-serif'],
+          },
+          fontSize: {
+            'hero': ['112px', { lineHeight: '0.88', letterSpacing: '-0.02em', fontWeight: '800' }],
+            'hero-mobile': ['56px', { lineHeight: '0.9', letterSpacing: '-0.02em', fontWeight: '800' }],
+            'manifesto': ['84px', { lineHeight: '0.92', letterSpacing: '-0.02em', fontWeight: '800' }],
+            'manifesto-mobile': ['44px', { lineHeight: '0.95', letterSpacing: '-0.02em', fontWeight: '800' }],
+            'section': ['60px', { lineHeight: '0.95', letterSpacing: '-0.015em', fontWeight: '800' }],
+            'section-mobile': ['38px', { lineHeight: '0.98', letterSpacing: '-0.015em', fontWeight: '800' }],
+            'row-title': ['36px', { lineHeight: '1.05', letterSpacing: '-0.01em', fontWeight: '700' }],
+            'card-title': ['26px', { lineHeight: '1.15', letterSpacing: '-0.01em', fontWeight: '700' }],
+            'body-lg': ['16px', { lineHeight: '1.55', fontWeight: '400' }],
+            'body-md': ['14px', { lineHeight: '1.55', fontWeight: '400' }],
+            'mono-md': ['13px', { lineHeight: '1.45', fontWeight: '500' }],
+            'mono-sm': ['12px', { lineHeight: '1.4', fontWeight: '500' }],
+          },
+        },
+      },
+    };
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-cream text-ink font-body antialiased selection:bg-lime selection:text-ink">
+
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Sticky Top Bar -->
+    <header class="sticky top-0 z-30 bg-cream border-b border-ink">
+      <div class="max-w-6xl mx-auto px-6 md:px-10 h-16 flex items-center justify-between gap-4">
+        <a href="#top" class="font-display text-card-title uppercase tracking-tight text-ink hover:opacity-80 transition-opacity">
+          <span data-design-text-token="card-title">SOURABH JINGAR®</span>
+        </a>
+
+        <nav aria-label="Primary" class="hidden md:flex items-center gap-6">
+          <a href="#stack" class="font-mono text-mono-sm uppercase tracking-wider text-ink px-3 py-1 rounded-full border border-transparent hover:border-ink hover:bg-lime transition-colors">
+            <span data-design-text-token="mono-sm">STACK</span>
+          </a>
+          <a href="#experience" class="font-mono text-mono-sm uppercase tracking-wider text-ink px-3 py-1 rounded-full border border-transparent hover:border-ink hover:bg-lime transition-colors">
+            <span data-design-text-token="mono-sm">EXPERIENCE</span>
+          </a>
+          <a href="#work" class="font-mono text-mono-sm uppercase tracking-wider text-ink px-3 py-1 rounded-full border border-transparent hover:border-ink hover:bg-lime transition-colors">
+            <span data-design-text-token="mono-sm">WORK</span>
+          </a>
+          <a href="#education" class="font-mono text-mono-sm uppercase tracking-wider text-ink px-3 py-1 rounded-full border border-transparent hover:border-ink hover:bg-lime transition-colors">
+            <span data-design-text-token="mono-sm">EDUCATION</span>
+          </a>
+        </nav>
+
+        <a href="#contact" class="inline-flex items-center gap-2 px-5 py-2 bg-lime text-ink border border-ink rounded-full font-mono text-mono-sm uppercase tracking-wider hover:bg-lime-hover transition-colors">
+          <span data-design-text-token="mono-sm">SAY HELLO</span>
+          <span aria-hidden="true">→</span>
+        </a>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- HERO SECTION -->
+      <section aria-labelledby="hero-heading" class="bg-cream border-b border-ink">
+        <div class="max-w-6xl mx-auto px-6 md:px-10 py-10 md:py-14">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end">
+
+            <!-- Left Massive Condensed Display Name + CTAs (8 cols) -->
+            <div class="lg:col-span-8 flex flex-col gap-6">
+              <div class="flex flex-wrap items-center gap-3">
+                <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-ink bg-cream-alt font-mono text-mono-sm uppercase tracking-wider text-ink">
+                  <span class="w-2 h-2 rounded-full bg-ink" aria-hidden="true"></span>
+                  <span data-design-text-token="mono-sm">FULL-STACK ENGINEER &amp; PROJECT LEAD</span>
+                </span>
+                <span class="inline-flex items-center px-3 py-1 rounded-full border border-ink bg-lime font-mono text-mono-sm uppercase tracking-wider text-ink tabular-nums">
+                  <span data-design-text-token="mono-sm">5+ YRS · BIKANER, INDIA</span>
+                </span>
+              </div>
+
+              <h1 id="hero-heading" class="font-display text-hero-mobile md:text-hero uppercase text-ink tracking-tight">
+                <span class="inline-flex items-center gap-3 flex-wrap">
+                  <span>SOURABH</span>
+                  <span class="inline-flex items-center justify-center w-16 h-16 md:w-20 md:h-20 rounded-full bg-ink text-lime border-4 border-lime font-display text-2xl md:text-3xl font-extrabold tracking-normal" aria-hidden="true">DEV</span>
+                </span>
+                <br>
+                <span>JINGAR</span>
+              </h1>
+
+              <p data-design-text-token="mono-md" class="font-mono text-mono-md text-ink-muted max-w-xl text-pretty">
+                Building multi-tenant SaaS platforms, real-time WebSocket systems, and high-craft Laravel + React/Next.js applications from architecture to production.
+              </p>
+
+              <div class="flex flex-wrap items-center gap-4 pt-2">
+                <a href="#contact" class="inline-flex items-center gap-2 px-6 py-3 bg-lime text-ink border border-ink rounded-full font-mono text-mono-sm uppercase tracking-wider hover:bg-lime-hover transition-colors">
+                  <span data-design-text-token="mono-sm">DISCUSS A PROJECT</span>
+                  <span aria-hidden="true">→</span>
+                </a>
+                <a href="#work" class="inline-flex items-center gap-2 px-6 py-3 bg-cream text-ink border border-ink rounded-full font-mono text-mono-sm uppercase tracking-wider hover:bg-cream-alt transition-colors">
+                  <span data-design-text-token="mono-sm">6 SHIPPED PROJECTS</span>
+                </a>
+                <a href="https://www.linkedin.com/in/sourabh-jingar/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-5 py-3 bg-cream text-ink border border-ink rounded-full font-mono text-mono-sm uppercase tracking-wider hover:bg-lime transition-colors">
+                  <span data-design-text-token="mono-sm">LINKEDIN</span>
+                  <span class="material-symbols-outlined text-mono-md" aria-hidden="true">arrow_outward</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Right Framed Portrait Card with Inner Pill Caption (4 cols) -->
+            <div class="lg:col-span-4">
+              <div class="relative rounded-2xl border border-ink overflow-hidden bg-cream-alt">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBoqBwvV-xe5dfVn6ke5HniZ4AfHSe4ZqtYcKMiBFuIjweQvUa5P-Lu5h-eL0z9keIxTNdYodXO7csN-9geZXHOlko1hOgNNXKiCGgrvJj-mH-s0wQlfl03z8FT-FzN-XZ7QQ7WJVjtYD5Jkuv5cG0B7HN0YqMKgu4avnb6WgDTPt77THgYDbvYmqEw8r-9EiSHmhdox_IwIXWwf_Gu2F5CdPNQopgKggcjjt5VMwhmn6A8028rQYAVfvM" alt="Sourabh Jingar — Full-Stack Software Engineer" class="w-full aspect-square object-cover" data-stitch-original-src="ecdf985f2b3f4ad6===../../images/portrait_sourabh.jpg">
+                <div class="p-3 bg-cream-alt border-t border-ink">
+                  <div class="w-full px-4 py-2 rounded-full border border-ink bg-cream font-mono text-mono-sm uppercase tracking-wide text-ink text-center">
+                    <span data-design-text-token="mono-sm">// THE LEAD YOU TRUST WITH PROD</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- DARK MANIFESTO BAND -->
+      <section aria-labelledby="manifesto-heading" class="bg-ink text-cream border-b border-ink">
+        <div class="max-w-6xl mx-auto px-6 md:px-10 py-14 md:py-20 flex flex-col gap-8">
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm uppercase tracking-widest text-dark-muted">
+            // MANIFESTO
+          </span>
+
+          <h2 id="manifesto-heading" class="font-display text-manifesto-mobile md:text-manifesto uppercase tracking-tight flex flex-col gap-2">
+            <span class="flex flex-wrap items-center gap-3">
+              <span>I BUILD</span>
+              <span class="px-4 py-1 bg-lime text-ink">FRONT.</span>
+              <span class="px-4 py-1 bg-mint text-ink">BACK.</span>
+            </span>
+            <span class="flex flex-wrap items-center gap-3">
+              <span>I LEAD</span>
+              <span class="px-4 py-1 bg-yellow text-ink">SHIPPING.</span>
+            </span>
+          </h2>
+
+          <div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-end pt-2">
+            <p data-design-text-token="mono-md" class="md:col-span-7 font-mono text-mono-md text-dark-muted text-pretty">
+              Full-stack developer and team lead with 5+ years of experience across Laravel, React.js, Next.js, Node.js, and MySQL. From SRS and multi-tenant database isolation to Linux servers, WebSockets, and payment checkouts—one accountable owner end to end.
+            </p>
+            <div class="md:col-span-5 flex flex-wrap md:justify-end gap-3">
+              <div class="px-4 py-3 border border-dark-muted/40 rounded-lg flex flex-col">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-muted">EXPERIENCE</span>
+                <span data-design-text-token="row-title" class="font-display text-row-title text-lime tabular-nums">5+ YEARS</span>
+              </div>
+              <div class="px-4 py-3 border border-dark-muted/40 rounded-lg flex flex-col">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-muted">SYSTEMS</span>
+                <span data-design-text-token="row-title" class="font-display text-row-title text-yellow tabular-nums">MULTI-TENANT</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION (01): WHAT I WORK WITH // LANGUAGES & TOOLS -->
+      <section id="stack" aria-labelledby="stack-heading" class="bg-cream border-b border-ink">
+        <div class="max-w-6xl mx-auto px-6 md:px-10 py-14 md:py-16 flex flex-col gap-8">
+
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+            <div class="flex items-baseline gap-3">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-ink-muted tabular-nums">(01)</span>
+              <h2 id="stack-heading" class="font-display text-section-mobile md:text-section uppercase text-ink">
+                WHAT I WORK WITH
+              </h2>
+            </div>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm uppercase tracking-wider text-ink-muted">
+              // LANGUAGES &amp; TOOLS
+            </span>
+          </div>
+
+          <div class="flex flex-col divide-y divide-dashed divide-ink-soft border-y border-dashed border-ink-soft">
+
+            <!-- 01 BACKEND -->
+            <div class="py-6 px-4 -mx-4 rounded-lg hover:bg-lime transition-colors grid grid-cols-1 lg:grid-cols-12 gap-4 items-center">
+              <div class="lg:col-span-6 flex items-baseline gap-5">
+                <span data-design-text-token="row-title" class="font-display text-row-title text-ink-muted/60 tabular-nums">01</span>
+                <div class="flex flex-col gap-1">
+                  <h3 data-design-text-token="row-title" class="font-display text-row-title uppercase text-ink">BACKEND &amp; APIS</h3>
+                  <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-ink-muted text-pretty">
+                    Multi-tenant architectures, secure REST APIs, real-time WebSockets, webhooks, and MVC systems.
+                  </p>
+                </div>
+              </div>
+              <div class="lg:col-span-6 flex flex-wrap lg:justify-end gap-2">
+                <span class="px-3.5 py-1.5 rounded-full border border-ink bg-cream font-mono text-mono-sm uppercase text-ink">PHP</span>
+                <span class="px-3.5 py-1.5 rounded-full border border-ink bg-cream font-mono text-mono-sm uppercase text-ink">LARAVEL</span>
+                <span class="px-3.5 py-1.5 rounded-full border border-ink bg-cream font-mono text-mono-sm uppercase text-ink">NODE.JS</span>
+                <span class="px-3.5 py-1.5 rounded-full border border-ink bg-cream font-mono text-mono-sm uppercase text-ink">PYTHON</span>
+                <span class="px-3.5 py-1.5 rounded-full border border-ink bg-cream font-mono text-mono-sm uppercase text-ink">REST APIS</span>
+                <span class="px-3.5 py-1.5 rounded-full border border-ink bg-cream font-mono text-mono-sm uppercase text-ink">WEBSOCKETS</span>
+                <span class="px-3.5 py-1.5 rounded-full border border-ink bg-cream font-mono text-mono-sm uppercase text-ink">WEBHOOKS</span>
+              </div>
+            </div>
+
+            <!-- 02 FRONTEND -->
+            <div class="py-6 px-4 -mx-4 rounded-lg hover:bg-lime transition-colors grid grid-cols-1 lg:grid-cols-12 gap-4 items-center">
+              <div class="lg:col-span-6 flex items-baseline gap-5">
+                <span data-design-text-token="row-title" class="font-display text-row-title text-ink-muted/60 tabular-nums">02</span>
+                <div class="flex flex-col gap-1">
+                  <h3 data-design-text-token="row-title" class="font-display text-row-title uppercase text-ink">FRONTEND &amp; UI</h3>
+                  <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-ink-muted text-pretty">
+                    SEO-ready storefronts, role-based dashboards, Inertia.js apps, and responsive TailwindCSS interfaces.
+                  </p>
+                </div>
+              </div>
+              <div class="lg:col-span-6 flex flex-wrap lg:justify-end gap-2">
+                <span class="px-3.5 py-1.5 rounded-full border border-ink bg-cream font-mono text-mono-sm uppercase text-ink">REACT.JS</span>
+                <span class="px-3.5 py-1.5 rounded-full border border-ink bg-cream font-mono text-mono-sm uppercase text-ink">NEXT.JS</span>
+                <span class="px-3.5 py-1.5 rounded-full border border-ink bg-cream font-mono text-mono-sm uppercase text-ink">INERTIA.JS</span>
+                <span class="px-3.5 py-1.5 rounded-full border border-ink bg-cream font-mono text-mono-sm uppercase text-ink">TAILWINDCSS</span>
+                <span class="px-3.5 py-1.5 rounded-full border border-ink bg-cream font-mono text-mono-sm uppercase text-ink">JAVASCRIPT</span>
+                <span class="px-3.5 py-1.5 rounded-full border border-ink bg-cream font-mono text-mono-sm uppercase text-ink">REACT NATIVE</span>
+              </div>
+            </div>
+
+            <!-- 03 DATABASES & OPS -->
+            <div class="py-6 px-4 -mx-4 rounded-lg hover:bg-lime transition-colors grid grid-cols-1 lg:grid-cols-12 gap-4 items-center">
+              <div class="lg:col-span-6 flex items-baseline gap-5">
+                <span data-design-text-token="row-title" class="font-display text-row-title text-ink-muted/60 tabular-nums">03</span>
+                <div class="flex flex-col gap-1">
+                  <h3 data-design-text-token="row-title" class="font-display text-row-title uppercase text-ink">DATABASES &amp; SERVER OPS</h3>
+                  <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-ink-muted text-pretty">
+                    Schema design, query optimization under heavy traffic, Linux administration, and AI-assisted workflows.
+                  </p>
+                </div>
+              </div>
+              <div class="lg:col-span-6 flex flex-wrap lg:justify-end gap-2">
+                <span class="px-3.5 py-1.5 rounded-full border border-ink bg-cream font-mono text-mono-sm uppercase text-ink">MYSQL</span>
+                <span class="px-3.5 py-1.5 rounded-full border border-ink bg-cream font-mono text-mono-sm uppercase text-ink">MARIADB</span>
+                <span class="px-3.5 py-1.5 rounded-full border border-ink bg-cream font-mono text-mono-sm uppercase text-ink">LINUX / UBUNTU</span>
+                <span class="px-3.5 py-1.5 rounded-full border border-ink bg-cream font-mono text-mono-sm uppercase text-ink">NGINX / APACHE</span>
+                <span class="px-3.5 py-1.5 rounded-full border border-ink bg-cream font-mono text-mono-sm uppercase text-ink">CLOUDFLARE</span>
+                <span class="px-3.5 py-1.5 rounded-full border border-ink bg-cream font-mono text-mono-sm uppercase text-ink">GIT</span>
+              </div>
+            </div>
+
+            <!-- 04 PAYMENTS & INTEGRATIONS -->
+            <div class="py-6 px-4 -mx-4 rounded-lg hover:bg-lime transition-colors grid grid-cols-1 lg:grid-cols-12 gap-4 items-center">
+              <div class="lg:col-span-6 flex items-baseline gap-5">
+                <span data-design-text-token="row-title" class="font-display text-row-title text-ink-muted/60 tabular-nums">04</span>
+                <div class="flex flex-col gap-1">
+                  <h3 data-design-text-token="row-title" class="font-display text-row-title uppercase text-ink">PAYMENTS &amp; INTEGRATIONS</h3>
+                  <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-ink-muted text-pretty">
+                    End-to-end checkout gateways, logistics webhooks, OAuth/SSO, and on-page SEO.
+                  </p>
+                </div>
+              </div>
+              <div class="lg:col-span-6 flex flex-wrap lg:justify-end gap-2">
+                <span class="px-3.5 py-1.5 rounded-full border border-ink bg-cream font-mono text-mono-sm uppercase text-ink">RAZORPAY</span>
+                <span class="px-3.5 py-1.5 rounded-full border border-ink bg-cream font-mono text-mono-sm uppercase text-ink">STRIPE</span>
+                <span class="px-3.5 py-1.5 rounded-full border border-ink bg-cream font-mono text-mono-sm uppercase text-ink">PAYPAL</span>
+                <span class="px-3.5 py-1.5 rounded-full border border-ink bg-cream font-mono text-mono-sm uppercase text-ink">PAYTM / PHONEPE</span>
+                <span class="px-3.5 py-1.5 rounded-full border border-ink bg-cream font-mono text-mono-sm uppercase text-ink">SHIPROCKET</span>
+                <span class="px-3.5 py-1.5 rounded-full border border-ink bg-cream font-mono text-mono-sm uppercase text-ink">OAUTH / SSO</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION (02): EMPLOYMENT HISTORY -->
+      <section id="experience" aria-labelledby="experience-heading" class="bg-cream-alt border-b border-ink">
+        <div class="max-w-6xl mx-auto px-6 md:px-10 py-14 md:py-16 flex flex-col gap-8">
+
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+            <div class="flex items-baseline gap-3">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-ink-muted tabular-nums">(02)</span>
+              <h2 id="experience-heading" class="font-display text-section-mobile md:text-section uppercase text-ink">
+                EMPLOYMENT HISTORY
+              </h2>
+            </div>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm uppercase tracking-wider text-ink-muted tabular-nums">
+              // JAN 2022 — PRESENT
+            </span>
+          </div>
+
+          <div class="grid grid-cols-1 gap-6">
+
+            <!-- Role 1: HpyAllGo -->
+            <article class="bg-cream border border-ink rounded-xl p-6 md:p-8 flex flex-col gap-4">
+              <div class="flex flex-col md:flex-row md:items-center justify-between gap-2 border-b border-dashed border-ink-soft pb-4">
+                <div>
+                  <h3 data-design-text-token="card-title" class="font-display text-card-title uppercase text-ink">
+                    Lead Software Developer — HpyAllGo, Bikaner
+                  </h3>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-ink-muted">
+                    Laravel · PHP · React.js · Inertia.js · TailwindCSS · MySQL
+                  </span>
+                </div>
+                <span class="inline-flex items-center px-4 py-1.5 rounded-full border border-ink bg-lime font-mono text-mono-sm uppercase text-ink tabular-nums self-start md:self-auto">
+                  AUG 2025 — PRESENT
+                </span>
+              </div>
+              <ul class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-2 font-body text-body-md text-ink-muted list-disc pl-5">
+                <li>Built a multi-tenant SaaS platform helping banks manage loan recovery and HR in one unified workspace.</li>
+                <li>Authored full SRS requirements and engineered an isolated, high-speed multi-client database architecture.</li>
+                <li>Automated lead assignment, field agent tracking, and official document generation with Hindi font support.</li>
+                <li>Collaborated directly with client management and stakeholders to align technical architecture with business goals.</li>
+              </ul>
+            </article>
+
+            <!-- Role 2: DunesFactory -->
+            <article class="bg-cream border border-ink rounded-xl p-6 md:p-8 flex flex-col gap-4">
+              <div class="flex flex-col md:flex-row md:items-center justify-between gap-2 border-b border-dashed border-ink-soft pb-4">
+                <div>
+                  <h3 data-design-text-token="card-title" class="font-display text-card-title uppercase text-ink">
+                    Project Lead &amp; Software Developer — DunesFactory Pvt. Ltd.
+                  </h3>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-ink-muted">
+                    Laravel · REST APIs · WebSockets · Payment Gateways · MySQL
+                  </span>
+                </div>
+                <span class="inline-flex items-center px-4 py-1.5 rounded-full border border-ink bg-cream-alt font-mono text-mono-sm uppercase text-ink tabular-nums self-start md:self-auto">
+                  MAY 2022 — AUG 2025
+                </span>
+              </div>
+              <ul class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-2 font-body text-body-md text-ink-muted list-disc pl-5">
+                <li>Led a technical team to engineer and ship large-scale Laravel web applications on schedule.</li>
+                <li>Designed a multi-tenant unified codebase powering multiple websites, cutting maintenance overhead.</li>
+                <li>Built secure REST APIs syncing web apps, mobile apps, and admin portals; optimized queries for heavy traffic.</li>
+                <li>Integrated Paytm, PayPal, Stripe, and Razorpay checkouts; built WebSocket real-time chat, file sharing, and cross-device image annotation.</li>
+              </ul>
+            </article>
+
+            <!-- Role 3: Neologics -->
+            <article class="bg-cream border border-ink rounded-xl p-6 md:p-8 flex flex-col gap-4">
+              <div class="flex flex-col md:flex-row md:items-center justify-between gap-2 border-b border-dashed border-ink-soft pb-4">
+                <div>
+                  <h3 data-design-text-token="card-title" class="font-display text-card-title uppercase text-ink">
+                    Software Developer — Neologics Resources Pvt. Ltd.
+                  </h3>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-ink-muted">
+                    Full-Stack UI · Backend · MySQL · Click-to-Call
+                  </span>
+                </div>
+                <span class="inline-flex items-center px-4 py-1.5 rounded-full border border-ink bg-cream-alt font-mono text-mono-sm uppercase text-ink tabular-nums self-start md:self-auto">
+                  JAN 2022 — APR 2022
+                </span>
+              </div>
+              <ul class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-2 font-body text-body-md text-ink-muted list-disc pl-5">
+                <li>Built an end-to-end loan management system covering customer onboarding, approval workflows, EMI tracking, and payment histories.</li>
+                <li>Developed role-based dashboards and integrated in-app click-to-call communication across UI, backend, and MySQL.</li>
+              </ul>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION (03): SELECTED WORK (6 REAL PROJECTS) -->
+      <section id="work" aria-labelledby="work-heading" class="bg-cream border-b border-ink">
+        <div class="max-w-6xl mx-auto px-6 md:px-10 py-14 md:py-16 flex flex-col gap-8">
+
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+            <div class="flex items-baseline gap-3">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-ink-muted tabular-nums">(03)</span>
+              <h2 id="work-heading" class="font-display text-section-mobile md:text-section uppercase text-ink">
+                SELECTED WORK
+              </h2>
+            </div>
+
+            <!-- Filter Pills -->
+            <div class="flex flex-wrap items-center gap-2" role="group" aria-label="Filter projects by category">
+              <button data-filter="all" aria-pressed="true" type="button" class="filter-pill px-4 py-1.5 rounded-full border border-ink bg-lime font-mono text-mono-sm uppercase text-ink transition-colors">
+                ALL (6)
+              </button>
+              <button data-filter="fintech" aria-pressed="false" type="button" class="filter-pill px-4 py-1.5 rounded-full border border-ink bg-cream font-mono text-mono-sm uppercase text-ink hover:bg-cream-alt transition-colors">
+                FINTECH &amp; CRM
+              </button>
+              <button data-filter="ecommerce" aria-pressed="false" type="button" class="filter-pill px-4 py-1.5 rounded-full border border-ink bg-cream font-mono text-mono-sm uppercase text-ink hover:bg-cream-alt transition-colors">
+                E-COMMERCE
+              </button>
+              <button data-filter="saas" aria-pressed="false" type="button" class="filter-pill px-4 py-1.5 rounded-full border border-ink bg-cream font-mono text-mono-sm uppercase text-ink hover:bg-cream-alt transition-colors">
+                ENTERPRISE SAAS
+              </button>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+            <!-- Project 1: Bank Lead Management System -->
+            <article data-category="fintech" class="project-card bg-cream-alt border border-ink rounded-xl p-6 flex flex-col justify-between gap-5 hover:bg-yellow/20 transition-colors">
+              <div class="flex flex-col gap-3">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="px-3 py-1 rounded-full border border-ink bg-lime font-mono text-mono-sm uppercase text-ink">FINTECH &amp; CRM</span>
+                  <span class="font-mono text-mono-sm text-ink-muted">MULTI-BRANCH</span>
+                </div>
+                <h3 data-design-text-token="card-title" class="font-display text-card-title uppercase text-ink">
+                  Bank Lead Management System
+                </h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-ink-muted text-pretty">
+                  Multi-branch platform for bank teams to track, assign, and manage customer leads with granular role-based access (Bank &amp; Regional Managers), REST APIs, and webhook lead synchronization.
+                </p>
+              </div>
+              <div class="flex flex-wrap items-center justify-between gap-3 pt-4 border-t border-dashed border-ink-soft">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-ink">Laravel · React.js · MySQL · Webhooks</span>
+                <button type="button" data-project="bank-lead" class="open-project-btn inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full border border-ink bg-cream font-mono text-mono-sm uppercase text-ink hover:bg-lime transition-colors">
+                  <span>DETAILS</span>
+                  <span aria-hidden="true">→</span>
+                </button>
+              </div>
+            </article>
+
+            <!-- Project 2: Loan Management Application -->
+            <article data-category="fintech" class="project-card bg-cream-alt border border-ink rounded-xl p-6 flex flex-col justify-between gap-5 hover:bg-yellow/20 transition-colors">
+              <div class="flex flex-col gap-3">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="px-3 py-1 rounded-full border border-ink bg-mint font-mono text-mono-sm uppercase text-ink">FINTECH &amp; CRM</span>
+                  <span class="font-mono text-mono-sm text-ink-muted">REAL-TIME</span>
+                </div>
+                <h3 data-design-text-token="card-title" class="font-display text-card-title uppercase text-ink">
+                  Loan Management Application
+                </h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-ink-muted text-pretty">
+                  End-to-end system for customer onboarding, loan approval, and monthly EMI tracking with real-time WebSocket updates, role-specific dashboards, and in-app click-to-call.
+                </p>
+              </div>
+              <div class="flex flex-wrap items-center justify-between gap-3 pt-4 border-t border-dashed border-ink-soft">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-ink">Laravel · React.js · WebSockets · MySQL</span>
+                <button type="button" data-project="loan-app" class="open-project-btn inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full border border-ink bg-cream font-mono text-mono-sm uppercase text-ink hover:bg-lime transition-colors">
+                  <span>DETAILS</span>
+                  <span aria-hidden="true">→</span>
+                </button>
+              </div>
+            </article>
+
+            <!-- Project 3: biteBasket (Online Store) -->
+            <article data-category="ecommerce" class="project-card bg-cream-alt border border-ink rounded-xl p-6 flex flex-col justify-between gap-5 hover:bg-yellow/20 transition-colors">
+              <div class="flex flex-col gap-3">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="px-3 py-1 rounded-full border border-ink bg-yellow font-mono text-mono-sm uppercase text-ink">E-COMMERCE</span>
+                  <span class="font-mono text-mono-sm text-ink-muted">INDEPENDENT</span>
+                </div>
+                <h3 data-design-text-token="card-title" class="font-display text-card-title uppercase text-ink">
+                  biteBasket (Online Store)
+                </h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-ink-muted text-pretty">
+                  Engineered and maintained a food e-commerce store featuring an SEO-friendly Next.js storefront, integrated online checkout, and automated Shiprocket shipping &amp; tracking webhooks.
+                </p>
+              </div>
+              <div class="flex flex-wrap items-center justify-between gap-3 pt-4 border-t border-dashed border-ink-soft">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-ink">Next.js · React · Laravel · Shiprocket</span>
+                <button type="button" data-project="bitebasket" class="open-project-btn inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full border border-ink bg-cream font-mono text-mono-sm uppercase text-ink hover:bg-lime transition-colors">
+                  <span>DETAILS</span>
+                  <span aria-hidden="true">→</span>
+                </button>
+              </div>
+            </article>
+
+            <!-- Project 4: Loan Recovery Platform -->
+            <article data-category="fintech" class="project-card bg-cream-alt border border-ink rounded-xl p-6 flex flex-col justify-between gap-5 hover:bg-yellow/20 transition-colors">
+              <div class="flex flex-col gap-3">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="px-3 py-1 rounded-full border border-ink bg-lime font-mono text-mono-sm uppercase text-ink">FINTECH &amp; CRM</span>
+                  <span class="font-mono text-mono-sm text-ink-muted">MULTI-CLIENT</span>
+                </div>
+                <h3 data-design-text-token="card-title" class="font-display text-card-title uppercase text-ink">
+                  Loan Recovery Platform
+                </h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-ink-muted text-pretty">
+                  Designed isolated multi-client database schemas, user management workflows, and real-time field tracking APIs for a specialized bank loan recovery platform.
+                </p>
+              </div>
+              <div class="flex flex-wrap items-center justify-between gap-3 pt-4 border-t border-dashed border-ink-soft">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-ink">Laravel · React.js · MySQL · REST APIs</span>
+                <button type="button" data-project="loan-recovery" class="open-project-btn inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full border border-ink bg-cream font-mono text-mono-sm uppercase text-ink hover:bg-lime transition-colors">
+                  <span>DETAILS</span>
+                  <span aria-hidden="true">→</span>
+                </button>
+              </div>
+            </article>
+
+            <!-- Project 5: Multi-Website Project -->
+            <article data-category="ecommerce" class="project-card bg-cream-alt border border-ink rounded-xl p-6 flex flex-col justify-between gap-5 hover:bg-yellow/20 transition-colors">
+              <div class="flex flex-col gap-3">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="px-3 py-1 rounded-full border border-ink bg-yellow font-mono text-mono-sm uppercase text-ink">E-COMMERCE</span>
+                  <span class="font-mono text-mono-sm text-ink-muted">UNIFIED CODEBASE</span>
+                </div>
+                <h3 data-design-text-token="card-title" class="font-display text-card-title uppercase text-ink">
+                  Multi-Website Storefront Engine
+                </h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-ink-muted text-pretty">
+                  Architected a multi-tenant system managing multiple e-commerce stores from a single codebase, integrating online payment gateways and real-time WebSocket chat.
+                </p>
+              </div>
+              <div class="flex flex-wrap items-center justify-between gap-3 pt-4 border-t border-dashed border-ink-soft">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-ink">Laravel · React.js · WebSockets · Payments</span>
+                <button type="button" data-project="multi-website" class="open-project-btn inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full border border-ink bg-cream font-mono text-mono-sm uppercase text-ink hover:bg-lime transition-colors">
+                  <span>DETAILS</span>
+                  <span aria-hidden="true">→</span>
+                </button>
+              </div>
+            </article>
+
+            <!-- Project 6: HRM System -->
+            <article data-category="saas" class="project-card bg-cream-alt border border-ink rounded-xl p-6 flex flex-col justify-between gap-5 hover:bg-yellow/20 transition-colors">
+              <div class="flex flex-col gap-3">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="px-3 py-1 rounded-full border border-ink bg-mint font-mono text-mono-sm uppercase text-ink">ENTERPRISE SAAS</span>
+                  <span class="font-mono text-mono-sm text-ink-muted">WEB + MOBILE</span>
+                </div>
+                <h3 data-design-text-token="card-title" class="font-display text-card-title uppercase text-ink">
+                  HRM &amp; Geofenced Attendance System
+                </h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-ink-muted text-pretty">
+                  Full HRM suite featuring geo-location boundary attendance, offline &amp; background employee visitor tracking, automated salary calculation, payslip generation, and leave regularization.
+                </p>
+              </div>
+              <div class="flex flex-wrap items-center justify-between gap-3 pt-4 border-t border-dashed border-ink-soft">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-ink">Laravel · React.js · React Native · MySQL</span>
+                <button type="button" data-project="hrm-system" class="open-project-btn inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full border border-ink bg-cream font-mono text-mono-sm uppercase text-ink hover:bg-lime transition-colors">
+                  <span>DETAILS</span>
+                  <span aria-hidden="true">→</span>
+                </button>
+              </div>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION (04): EDUCATION & CONTACT -->
+      <section id="education" aria-labelledby="education-heading" class="bg-cream-alt border-b border-ink">
+        <div class="max-w-6xl mx-auto px-6 md:px-10 py-14 md:py-16 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+
+          <!-- Education (5 cols) -->
+          <div class="lg:col-span-5 flex flex-col gap-5">
+            <div class="flex items-baseline gap-3">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-ink-muted tabular-nums">(04)</span>
+              <h2 id="education-heading" class="font-display text-section-mobile uppercase text-ink">EDUCATION</h2>
+            </div>
+
+            <div class="bg-cream border border-ink rounded-xl divide-y divide-dashed divide-ink-soft">
+              <div class="p-5 flex items-start justify-between gap-4">
+                <div>
+                  <h3 data-design-text-token="card-title" class="font-display text-card-title uppercase text-ink">M.Sc. Computer Science</h3>
+                  <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-ink-muted">NSP College, MGSU, Bikaner</p>
+                </div>
+                <span class="px-3 py-1 rounded-full border border-ink bg-lime font-mono text-mono-sm text-ink tabular-nums">2022</span>
+              </div>
+              <div class="p-5 flex items-start justify-between gap-4">
+                <div>
+                  <h3 data-design-text-token="card-title" class="font-display text-card-title uppercase text-ink">Bachelor of Commerce</h3>
+                  <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-ink-muted">NSP College, MGSU, Bikaner</p>
+                </div>
+                <span class="px-3 py-1 rounded-full border border-ink bg-cream-alt font-mono text-mono-sm text-ink tabular-nums">2020</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact CTA Card (7 cols) -->
+          <div id="contact" class="lg:col-span-7 bg-ink text-cream border border-ink rounded-xl p-8 flex flex-col gap-6">
+            <div class="flex flex-col gap-2">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm uppercase tracking-widest text-lime">
+                // LET&#39;S BUILD SOMETHING SOLID
+              </span>
+              <h2 class="font-display text-section-mobile md:text-section uppercase text-cream">
+                READY TO SHIP YOUR NEXT PRODUCT?
+              </h2>
+              <p data-design-text-token="mono-md" class="font-mono text-mono-md text-dark-muted text-pretty">
+                Available for senior full-stack roles, technical leadership, and multi-tenant SaaS architecture.
+              </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 font-mono text-mono-sm">
+              <button id="copy-email-btn" type="button" class="flex items-center justify-between px-4 py-3 rounded-lg border border-dark-muted/40 bg-ink hover:border-lime text-left transition-colors">
+                <span id="copy-email-text" class="text-cream">sourabhjingar.sd@gmail.com</span>
+                <span class="material-symbols-outlined text-lime text-mono-md" aria-hidden="true">content_copy</span>
+              </button>
+              <div class="flex items-center justify-between px-4 py-3 rounded-lg border border-dark-muted/40 bg-ink">
+                <span class="text-cream tabular-nums">+91 7073 751663</span>
+                <span class="material-symbols-outlined text-lime text-mono-md" aria-hidden="true">call</span>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-3 pt-1">
+              <a href="https://www.linkedin.com/in/sourabh-jingar/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-6 py-3 bg-lime text-ink border border-lime rounded-full font-mono text-mono-sm uppercase tracking-wider hover:bg-lime-hover transition-colors">
+                <span>LINKEDIN</span>
+                <span aria-hidden="true">→</span>
+              </a>
+              <a href="https://github.com/sourabhjeengar" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-6 py-3 bg-ink text-cream border border-cream rounded-full font-mono text-mono-sm uppercase tracking-wider hover:bg-cream hover:text-ink transition-colors">
+                <span>GITHUB</span>
+                <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Minimal Footer -->
+    <footer class="bg-cream">
+      <div class="max-w-6xl mx-auto px-6 md:px-10 py-6 flex flex-col sm:flex-row items-center justify-between gap-4 font-mono text-mono-sm uppercase text-ink-muted">
+        <span class="tabular-nums">© 2026 SOURABH JINGAR · BIKANER, INDIA</span>
+        <span>LARAVEL · REACT.JS · NEXT.JS · NODE.JS · MYSQL</span>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Project Detail Modal -->
+  <div id="project-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title" class="fixed inset-0 z-50 flex items-center justify-center p-6 bg-ink/70">
+    <div class="bg-cream border-2 border-ink rounded-xl max-w-xl w-full p-6 md:p-8 flex flex-col gap-5">
+      <div class="flex items-start justify-between gap-4 border-b border-dashed border-ink-soft pb-4">
+        <div class="flex flex-col gap-1">
+          <span id="modal-tag" class="font-mono text-mono-sm uppercase text-ink-muted"></span>
+          <h3 id="modal-title" class="font-display text-row-title uppercase text-ink"></h3>
+        </div>
+        <button id="close-modal-btn" type="button" aria-label="Close project details" class="w-10 h-10 rounded-full border border-ink bg-lime flex items-center justify-center text-ink hover:bg-lime-hover transition-colors shrink-0">
+          <span class="material-symbols-outlined" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <p id="modal-desc" class="font-body text-body-md text-ink-muted text-pretty"></p>
+      <div class="bg-cream-alt border border-ink rounded-lg p-4 flex flex-col gap-2">
+        <span class="font-mono text-mono-sm uppercase text-ink">KEY HIGHLIGHTS</span>
+        <ul id="modal-bullets" class="font-body text-body-md text-ink list-disc pl-5 flex flex-col gap-1.5"></ul>
+      </div>
+      <div id="modal-stack" class="font-mono text-mono-sm uppercase text-ink-muted"></div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      // Project category filter pills
+      var pills = document.querySelectorAll('.filter-pill');
+      var cards = document.querySelectorAll('.project-card');
+      pills.forEach(function (pill) {
+        pill.addEventListener('click', function () {
+          var filter = pill.getAttribute('data-filter');
+          pills.forEach(function (p) {
+            var active = p === pill;
+            p.setAttribute('aria-pressed', active ? 'true' : 'false');
+            p.className = active
+              ? 'filter-pill px-4 py-1.5 rounded-full border border-ink bg-lime font-mono text-mono-sm uppercase text-ink transition-colors'
+              : 'filter-pill px-4 py-1.5 rounded-full border border-ink bg-cream font-mono text-mono-sm uppercase text-ink hover:bg-cream-alt transition-colors';
+          });
+          cards.forEach(function (card) {
+            var cat = card.getAttribute('data-category');
+            if (filter === 'all' || cat === filter) {
+              card.removeAttribute('hidden');
+            } else {
+              card.setAttribute('hidden', '');
+            }
+          });
+        });
+      });
+
+      // Copy email
+      var copyBtn = document.getElementById('copy-email-btn');
+      var copyText = document.getElementById('copy-email-text');
+      if (copyBtn && copyText) {
+        copyBtn.addEventListener('click', function () {
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText('sourabhjingar.sd@gmail.com').catch(function () {});
+          }
+          copyText.textContent = 'COPIED TO CLIPBOARD!';
+          setTimeout(function () {
+            copyText.textContent = 'sourabhjingar.sd@gmail.com';
+          }, 2000);
+        });
+      }
+
+      // Project details modal
+      var projects = {
+        'bank-lead': {
+          tag: 'FINTECH & CRM · MULTI-BRANCH',
+          title: 'Bank Lead Management System',
+          desc: 'Multi-branch platform for bank teams to track, assign, and manage customer leads with granular role-based access.',
+          bullets: [
+            'Role-based access controls for Bank Managers and Regional Managers.',
+            'REST APIs and webhook integrations for lead synchronization and visitor source tracking.',
+            'Branch-level performance analytics dashboards.'
+          ],
+          stack: 'STACK: LARAVEL · PHP · REACT.JS · MYSQL · REST APIS · WEBHOOKS'
+        },
+        'loan-app': {
+          tag: 'FINTECH & CRM · REAL-TIME',
+          title: 'Loan Management Application',
+          desc: 'End-to-end loan lifecycle platform covering onboarding, approval workflows, and monthly EMI tracking.',
+          bullets: [
+            'Real-time WebSocket updates across approval stages and payment histories.',
+            'Role-specific dashboards for admins, agents, and customers.',
+            'Integrated in-app click-to-call communication.'
+          ],
+          stack: 'STACK: LARAVEL · REACT.JS · MYSQL · WEBSOCKETS · REST APIS'
+        },
+        'bitebasket': {
+          tag: 'E-COMMERCE · INDEPENDENT PROJECT',
+          title: 'biteBasket (Online Store)',
+          desc: 'Full-stack e-commerce store for food products built for high organic search visibility and automated fulfillment.',
+          bullets: [
+            'SEO-friendly Next.js storefront with fast product discovery and checkout.',
+            'Automated Shiprocket shipping and real-time tracking webhooks.',
+            'Integrated payment gateway flows.'
+          ],
+          stack: 'STACK: NEXT.JS · REACT.JS · LARAVEL · MYSQL · SHIPROCKET API · SEO'
+        },
+        'loan-recovery': {
+          tag: 'FINTECH & CRM · MULTI-CLIENT',
+          title: 'Loan Recovery Platform',
+          desc: 'Specialized multi-tenant loan recovery platform with strict client data isolation and field operations tracking.',
+          bullets: [
+            'Multi-client database schemas keeping each bank client isolated and fast.',
+            'Automated lead assignment and field agent tracking APIs.',
+            'Official document generation with Hindi font support.'
+          ],
+          stack: 'STACK: LARAVEL · REACT.JS · MYSQL · REST APIS'
+        },
+        'multi-website': {
+          tag: 'E-COMMERCE · UNIFIED CODEBASE',
+          title: 'Multi-Website Storefront Engine',
+          desc: 'Multi-tenant architecture powering multiple e-commerce storefronts from one unified Laravel + React codebase.',
+          bullets: [
+            'Reduced maintenance overhead by consolidating multiple stores into one codebase.',
+            'Integrated Paytm, PayPal, Stripe, and Razorpay checkouts.',
+            'Real-time WebSocket customer chat and file sharing.'
+          ],
+          stack: 'STACK: LARAVEL · REACT.JS · MYSQL · WEBSOCKETS · PAYMENT GATEWAYS'
+        },
+        'hrm-system': {
+          tag: 'ENTERPRISE SAAS · WEB + MOBILE',
+          title: 'HRM & Geofenced Attendance System',
+          desc: 'Comprehensive Human Resource Management system supporting web portals and React Native mobile field apps.',
+          bullets: [
+            'Geo-location boundary (geofenced) attendance and offline/background visitor tracking.',
+            'Automated salary calculation, payslip generation, and leave regularization.',
+            'Synchronized across web and mobile via REST APIs.'
+          ],
+          stack: 'STACK: LARAVEL · REACT.JS · REACT NATIVE · MYSQL · REST APIS'
+        }
+      };
+
+      var modal = document.getElementById('project-modal');
+      var modalTag = document.getElementById('modal-tag');
+      var modalTitle = document.getElementById('modal-title');
+      var modalDesc = document.getElementById('modal-desc');
+      var modalBullets = document.getElementById('modal-bullets');
+      var modalStack = document.getElementById('modal-stack');
+      var closeBtn = document.getElementById('close-modal-btn');
+
+      document.querySelectorAll('.open-project-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var p = projects[btn.getAttribute('data-project')];
+          if (!p || !modal) return;
+          modalTag.textContent = p.tag;
+          modalTitle.textContent = p.title;
+          modalDesc.textContent = p.desc;
+          modalStack.textContent = p.stack;
+          modalBullets.innerHTML = '';
+          p.bullets.forEach(function (b) {
+            var li = document.createElement('li');
+            li.textContent = b;
+            modalBullets.appendChild(li);
+          });
+          modal.removeAttribute('hidden');
+        });
+      });
+
+      function closeModal() {
+        if (modal) modal.setAttribute('hidden', '');
+      }
+      if (closeBtn) closeBtn.addEventListener('click', closeModal);
+      if (modal) {
+        modal.addEventListener('click', function (e) {
+          if (e.target === modal) closeModal();
+        });
+      }
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') closeModal();
+      });
+    })();
+  </script>
+
+
+</body></html>
